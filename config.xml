@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="com.miempresa.miapp" version="1.0.0" xmlns="http://w3.org">
+    <name>X Files</name>
+    <description>Información visual</description>
+    <content src="1_XF.html" />
+</widget>
